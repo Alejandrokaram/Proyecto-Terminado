@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/home-style.css">
+    <title>Dashboard</title>
+</head>
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2 class="logo">📦 Dashboard</h2>
+        <nav>
+            <a href="#" class="active">📁 Proyectos</a>
+            <a href="#" id="btnCerrarSesion">🔒 Cerrar sesión</a>
+        </nav>
+    </aside>
+
+    <!-- Contenido principal -->
+    <main class="main">
+        <header class="main-header">
+            <h1>Gestión de Proyectos</h1>
+            <button class="btn-primary" id="btnNuevoProyecto">+ Nuevo proyecto</button>
+        </header>
+
+        <!-- LISTA DE PROYECTOS -->
+        <section id="contenedorProyectos" class="proyectos-lista">
+            <!-- Aquí se insertan las tarjetas dinámicamente -->
+        </section>
+    </main>
+
+
+    <!-- MODAL PROYECTO -->
+<div id="modalProyecto" class="modal hidden">
+  <div class="modal-content">
+    <h2 id="modalTitulo">Proyecto</h2>
+
+    <form id="formProyecto">
+
+      <!-- NOMBRE -->
+      <label>Nombre del proyecto</label>
+      <input type="text" id="nombreProyecto" required>
+
+      <!-- DESCRIPCIÓN -->
+      <label>Descripción</label>
+      <textarea id="descripcionProyecto" required></textarea>
+
+      <!-- TECNOLOGÍAS -->
+      <label>Tecnologías (separadas por coma)</label>
+      <input type="text" id="tecnologiasProyecto" placeholder="HTML, CSS, JavaScript" required>
+
+      <!-- IMÁGENES -->
+      <label>Imágenes (URLs separadas por coma)</label>
+      <input type="text" id="imagenesProyecto" placeholder="https://img1.com, https://img2.com">
+
+      <!-- REPOSITORIO -->
+      <label>Enlace al repositorio</label>
+      <input type="url" id="repoProyecto" placeholder="https://github.com/usuario/proyecto">
+
+      <div class="modal-buttons">
+        <button type="submit" class="btn-primary">Guardar</button>
+        <button type="button" id="btnCancelar" class="btn-secondary">Cancelar</button>
+      </div>
+
+    </form>
+  </div>
+</div>
+
+
+    <script src="js/home.js" type="module"></script>
+
+</body>
+</html>

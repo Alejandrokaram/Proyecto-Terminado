@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Portafolio</title>
+
+  <!-- ESTILOS -->
+  <link rel="stylesheet" href="./css/style.css">
+
+  <!-- AOS Animaciones -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <h1>Mi Portafolio</h1>
+    <nav>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h2 data-aos="fade-up">
+      Hola, soy <span>Alejandro Karam</span> Desarrollador Web
+    </h2>
+    <p data-aos="fade-up" data-aos-delay="150">
+      Bienvenido a mi portafolio donde muestro los proyectos desarrollados.
+    </p>
+  </section>
+
+  <!-- PROYECTOS -->
+  <section id="proyectos" class="proyectos">
+    <h2>Mis Proyectos</h2>
+
+    <!-- Contenedor donde se insertan las tarjetas desde JS -->
+    <div id="proyectos-container" class="grid-proyectos"></div>
+  </section>
+
+  <!-- SOBRE MÍ -->
+  <section id="sobre-mi" class="sobre-mi">
+    <div class="sobre-mi-card" data-aos="fade-right">
+      <h2>Sobre mí</h2>
+      <p>
+        Soy estudiante de 5to semestre y me gusta trabajar con HTML, CSS y JavaScript.
+        Este portafolio está conectado a un BackOffice donde administro los proyectos
+        que ves aquí.
+      </p>
+      <p>
+        Me gusta mantener el código sencillo y ordenado, usando buenas prácticas básicas
+        y diseños limpios que se adapten a diferentes pantallas.
+      </p>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="contacto">
+    <h2>Contacto</h2>
+    <p class="contacto-text">
+      Si quieres ponerte en contacto conmigo, te dejo algunas formas:
+    </p>
+
+    <div class="contacto-grid" data-aos="fade-up">
+      <div class="contacto-item">
+        <h3>Correo</h3>
+        <p>
+          <a href="mailto:correo@ejemplo.com">
+            alejandrokaram714@gmail.com
+          </a>
+        </p>
+      </div>
+
+      <div class="contacto-item">
+        <h3>GitHub</h3>
+        <p>
+          <a href="https://github.com/"
+             target="_blank"
+             rel="noopener noreferrer">
+            https://github.com/Alejandrokaram
+          </a>
+        </p>
+      </div>
+
+      <div class="contacto-item">
+        <h3>Instagram</h3>
+        <p>
+          <a href="https://www.instagram.com/"
+             target="_blank"
+             rel="noopener noreferrer">
+            https://www.instagram.com/alejandrokaramm10/
+          </a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    Portafolio © 2025
+  </footer>
+
+  <!-- JS -->
+  <script src="./main.js"></script>
+
+  <!-- AOS -->
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+
+</body>
+</html>
